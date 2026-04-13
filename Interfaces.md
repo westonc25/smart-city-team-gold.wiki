@@ -7,7 +7,7 @@ This page has all the user interfaces in the Smart City. Each interface represen
 
 ## Available Interfaces
 
-- [[Interfaces/Login-Screen]]
+- [Login Screen](Interface Login Screen)
 - [Sign Up Screen](Interfaces/Sign-Up-Screen)
 - [Map Screen](Interfaces/Map-Screen)
 - [Forum Feed](Interfaces/Forum-Feed)
