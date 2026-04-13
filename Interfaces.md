@@ -1,5 +1,5 @@
 # Smart City Interfaces
----
+
 **Author(s):** Derrick Stewart
 
 ## Overview
