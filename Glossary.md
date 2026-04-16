@@ -1,5 +1,3 @@
-# Glossary
-
 <dl>
   <dt>Android</dt>
   <dd>An open-source operating system used on mobile devices such as smartphones and tablets.</dd>
