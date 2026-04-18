@@ -93,3 +93,4 @@ All development takes place on the [GitHub repository](https://github.com/weston
 For questions about specific screens or features, refer to the relevant wiki page linked above or reach out in the team channel.
 
 ---
+Author(s): Tony Cairuz
