@@ -1,3 +1,4 @@
+Author(s): Tony Cairuz
 # Smart City Introduction
 
 Welcome to the **Smart City** wiki. The central reference for understanding, navigating, and contributing to the Smart City mobile application built by Team Gold.
@@ -91,6 +92,3 @@ smart-city-team-gold/
 All development takes place on the [GitHub repository](https://github.com/westonc25/smart-city-team-gold). Feature work is done on branches and merged into `main` via pull requests.
 
 For questions about specific screens or features, refer to the relevant wiki page linked above or reach out in the team channel.
-
----
-Author(s): Tony Cairuz
