@@ -1,6 +1,6 @@
 # Profile Page
 
-**Author(s): Nick Kooshki** 
+**Author(s):** Nick Kooshki
 
 ## Brief Description
 
