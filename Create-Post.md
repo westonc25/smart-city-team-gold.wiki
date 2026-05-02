@@ -1,4 +1,4 @@
-# Create Post Page
+# Create Post
 
 **Author(s):** Nick Kooshki
 
