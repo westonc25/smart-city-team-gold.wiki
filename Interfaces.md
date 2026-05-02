@@ -3,7 +3,7 @@
 **Author(s):** Derrick Stewart
 
 ## Overview
-This page has all the user interfaces in the Smart City. Each interface represents a screen that users interact with while using the app.
+This page has all the user interfaces in Smart City. Each interface represents a screen that users interact with while using the app.
 
 ## Available Interfaces
 
