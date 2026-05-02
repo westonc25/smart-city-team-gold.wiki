@@ -11,7 +11,7 @@ The Login screen allows you to access your SmartCity account by entering your em
 
 ## Annotated Screenshot  
 
-<img width="1772" height="1481" alt="Screenshot 2026-05-02 150335" src="https://github.com/user-attachments/assets/2a8d50d7-bf6b-4eec-a08e-d1b0e472c5b5" />
+<img width="1772" height="1481" alt="Screenshot 2026-05-02 150335" src="https://github.com/user-attachments/assets/5d6e8362-4b0d-4643-91df-297afa563500" />
 
 ---
 
