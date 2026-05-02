@@ -1,6 +1,6 @@
 # Submitting a Forum Post
 
-**Author(s):** Derrick Stewart, Nick Kooshki
+**Author(s):** Derrick Stewart, Nick Kooshki, Weston Carmack
 
 This page walks through the task of creating a new community forum post in Smart City. For the layout and fields referenced below, see the [Create Post](https://github.com/westonc25/smart-city-team-gold/wiki/Create-Post) interface page.
 
@@ -19,6 +19,9 @@ Posts in Smart City are geo-tagged to a location so that other residents nearby 
 **Interface:** [Create Post](https://github.com/westonc25/smart-city-team-gold/wiki/Create-Post)
 
 1. Tap the **Forum** tab in the bottom navigation bar to open the [Forum Feed](https://github.com/westonc25/smart-city-team-gold/wiki/Forum-Feed).
+
+![Create Post](https://imgur.com/o4xTwvt)
+
 2. In the top-right corner of the feed, tap the **+ Create Post** button.
 3. The [Create Post](https://github.com/westonc25/smart-city-team-gold/wiki/Create-Post) sheet slides up over the feed, ready for input.
 
