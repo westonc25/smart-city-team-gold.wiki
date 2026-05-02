@@ -1,6 +1,8 @@
+# Author(s): Carlos Moll
+
 # References
 
- [1] Joyce, H. (2025, March 26). Urban overcrowding: A major driver of pollution crises. ShunWaste. https://shunwaste.com/article/how-is-overcrowding-in-cities-causing-more-pollution
+[1] Joyce, H. (2025, March 26). Urban overcrowding: A major driver of pollution crises. ShunWaste. https://shunwaste.com/article/how-is-overcrowding-in-cities-causing-more-pollution
 
 [2] Lee, S. (2025, May 27). Understanding urban overcrowding: The social and economic implications of overcrowding in cities. Number Analytics. https://www.numberanalytics.com/blog/ultimate-guide-to-overcrowding-in-urban-sociology
 
