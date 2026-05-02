@@ -1,6 +1,6 @@
 # Create Post Page
 
-**Author(s):** 
+**Author(s): Nick Kooshki** 
 
 
 interface
