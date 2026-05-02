@@ -47,11 +47,11 @@ The Create Account screen allows you to sign up for a SmartCity account so you c
 | Control | Type | Description | Related Task Page |
 |--------|------|------------|-------------------|
 | First name input | Text Field | Accepts your first name | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/User-Authentication) |
-| Last name input | Text Field | Accepts your last name | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen) |
-| Email Input | Text Field | Accepts your email for account creation | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen) |
-| Password Input | Secure Text Field | Accepts your password | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen) |
-| Create Account Button | Button | Submits your credentials to create account | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen) |
-| Back to Login Button | Button | Navigates you back to Login screen | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen)|
+| Last name input | Text Field | Accepts your last name | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/User-Authentication) |
+| Email Input | Text Field | Accepts your email for account creation | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/User-Authentication) |
+| Password Input | Secure Text Field | Accepts your password | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/User-Authentication) |
+| Create Account Button | Button | Submits your credentials to create account | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/User-Authentication) |
+| Back to Login Button | Button | Navigates you back to Login screen | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/User-Authentication)|
 
 ---
 
@@ -95,5 +95,5 @@ This screen is connected to the following pages:
 - [Login Screen](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen) (where users can return if they already have an account)  
 
 **Processes:**  
-- [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen) (steps for registering a new account and logging into one)
+- [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/User-Authentication) (steps for registering a new account and logging into one)
 
