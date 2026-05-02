@@ -25,9 +25,10 @@ Smart City uses a token-based session model. When a user logs in or creates an a
     - On failure (for example, email already in use or network error), an inline error message is shown beneath the form.
 6. To return to the login flow without creating an account, tap **Back to Login**.
 
-<img width="409" height="864" alt="Edited Home Page" src="https://github.com/user-attachments/assets/0db5b564-4e91-4581-a8d5-894e26ac580c" />
+<img width="409" height="864" alt="2" src="https://github.com/user-attachments/assets/46becb38-c0c9-468e-9673-e4b5977564ff" />
+<img width="409" height="864" alt="5" src="https://github.com/user-attachments/assets/0a525e10-c4e5-49b4-ba2b-1d2ea8f3b293" />
 
-<img width="409" height="864" alt="Edited Signup Page" src="https://github.com/user-attachments/assets/0e2ba10e-9cb9-40b4-ac67-5c5c4392d197" />
+
 
 ---
 
@@ -43,7 +44,7 @@ Smart City uses a token-based session model. When a user logs in or creates an a
     - On failure, an inline error message explains the problem (invalid credentials, inactive account, or network error).
 5. If you do not have an account yet, tap **Create account** to go to the [Sign Up Screen](https://github.com/westonc25/smart-city-team-gold/wiki/Sign-Up-Screen) instead.
 
-<img width="409" height="864" alt="Login Page Edited" src="https://github.com/user-attachments/assets/74646f31-b342-4ada-b90c-4c5b2a4f7533" />
+<img width="409" height="864" alt="1" src="https://github.com/user-attachments/assets/a3765aac-622b-4720-bd1a-b87c416d91c1" />
 
 ---
 
@@ -65,6 +66,9 @@ Once a user is authenticated, the session token is persisted on the device. When
 2. Scroll to the bottom of the [Profile Page](https://github.com/westonc25/smart-city-team-gold/wiki/Profile-Page).
 3. Tap **Log Out**.
 4. The app clears the stored session token and returns to the [Login Screen](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen).
+
+<img width="409" height="864" alt="3" src="https://github.com/user-attachments/assets/ab9382f5-e919-4bdb-b4f3-8b1b143e7ea5" />
+<img width="409" height="864" alt="4" src="https://github.com/user-attachments/assets/48456fac-dd01-43bb-81d5-dfeed50f5e89" />
 
 ---
 
