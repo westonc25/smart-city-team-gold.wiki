@@ -1,6 +1,11 @@
-## Author(s): Carlos Moll
+# Smart City References
 
-# References
+## Overview
+Author(s): Carlos Moll
+
+This page lists all the references that were used in the development of the Smart City application. 
+
+## References
 
 [1] Joyce, H. (2025, March 26). Urban overcrowding: A major driver of pollution crises. ShunWaste. https://shunwaste.com/article/how-is-overcrowding-in-cities-causing-more-pollution
 
