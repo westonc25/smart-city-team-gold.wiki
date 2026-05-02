@@ -46,7 +46,7 @@ The Create Account screen allows you to sign up for a SmartCity account so you c
 
 | Control | Type | Description | Related Task Page |
 |--------|------|------------|-------------------|
-| First name input | Text Field | Accepts your first name | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen) |
+| First name input | Text Field | Accepts your first name | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/User-Authentication) |
 | Last name input | Text Field | Accepts your last name | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen) |
 | Email Input | Text Field | Accepts your email for account creation | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen) |
 | Password Input | Secure Text Field | Accepts your password | [User Authentication](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen) |
