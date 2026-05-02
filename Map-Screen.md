@@ -1,5 +1,5 @@
 # Map Screen
 
-**Author(s):** Derrick Stewart
+**Author(s):** 
 
 interface
