@@ -1,4 +1,4 @@
-Author(s): Tony Cairuz
+**Author:** Tony Cairuz
 # Smart City Introduction
 
 Welcome to the **Smart City** wiki. The central reference for understanding, navigating, and contributing to the Smart City mobile application built by Team Gold.
