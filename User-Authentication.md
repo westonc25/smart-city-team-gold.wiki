@@ -43,6 +43,8 @@ Smart City uses a token-based session model. When a user logs in or creates an a
     - On failure, an inline error message explains the problem (invalid credentials, inactive account, or network error).
 5. If you do not have an account yet, tap **Create account** to go to the [Sign Up Screen](https://github.com/westonc25/smart-city-team-gold/wiki/Sign-Up-Screen) instead.
 
+<img width="409" height="864" alt="Login Page Edited" src="https://github.com/user-attachments/assets/74646f31-b342-4ada-b90c-4c5b2a4f7533" />
+
 ---
 
 ## Task 3 — Stay Logged In Across Sessions
