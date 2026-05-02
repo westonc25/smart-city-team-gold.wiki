@@ -1,5 +1,5 @@
 # Profile Page
 
-**Author(s):** Derrick Stewart
+**Author(s):** 
 
 interface
