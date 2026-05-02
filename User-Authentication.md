@@ -1,6 +1,6 @@
 # User Authentication
 
-**Author(s):** Derrick Stewart, Nick Kooshki
+**Author(s):** Derrick Stewart, Nick Kooshki, Carlos Moll 
 
 This page walks through the tasks a user performs to authenticate with the Smart City app — signing up for a new account, logging in, and signing out. For the screens referenced in these steps, see the [Login Screen](https://github.com/westonc25/smart-city-team-gold/wiki/Login-Screen) and [Sign Up Screen](https://github.com/westonc25/smart-city-team-gold/wiki/Sign-Up-Screen) interface pages.
 
@@ -24,6 +24,10 @@ Smart City uses a token-based session model. When a user logs in or creates an a
     - On success, the backend creates the user record, issues a session token, and the app navigates to the Map tab.
     - On failure (for example, email already in use or network error), an inline error message is shown beneath the form.
 6. To return to the login flow without creating an account, tap **Back to Login**.
+
+<img width="409" height="864" alt="Edited Home Page" src="https://github.com/user-attachments/assets/0db5b564-4e91-4581-a8d5-894e26ac580c" />
+
+<img width="409" height="864" alt="Edited Signup Page" src="https://github.com/user-attachments/assets/0e2ba10e-9cb9-40b4-ac67-5c5c4392d197" />
 
 ---
 
