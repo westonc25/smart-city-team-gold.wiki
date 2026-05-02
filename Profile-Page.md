@@ -1,5 +1,5 @@
 # Profile Page
 
-**Author(s):** 
+**Author(s): Nick Kooshki** 
 
 interface
