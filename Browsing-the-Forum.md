@@ -1,6 +1,6 @@
 # Browsing the Forum
 
-**Author(s):** Derrick Stewart, Nick Kooshki
+**Author(s):** Derrick Stewart, Nick Kooshki, Weston Carmack
 
 This page covers the tasks a user performs when reading community content in Smart City: viewing the feed, opening a post, reading comments, and filtering by category. For the layout of the feed itself, see the [Forum Feed](https://github.com/westonc25/smart-city-team-gold/wiki/Forum-Feed) interface page.
 
