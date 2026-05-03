@@ -57,7 +57,7 @@ The Community Forum is a geo-tagged feed of posts created by nearby residents. E
 
 1. In the feed, tap any post card.
 
-<img width="400" height="905" alt="Image" src="https://github.com/user-attachments/assets/74670e27-869d-4143-be2c-f38a28f43d95" />
+<img width="216" height="480" alt="Image" src="https://github.com/user-attachments/assets/74670e27-869d-4143-be2c-f38a28f43d95" />
 
 2. The post detail screen opens, showing:
     - The full post title and body
@@ -74,6 +74,8 @@ The Community Forum is a geo-tagged feed of posts created by nearby residents. E
 ## Task 4 — Add a Comment to a Post
 
 **Interface:** Post Detail screen
+
+<img width="216" height="480" alt="Image" src="https://github.com/user-attachments/assets/69d0dd8b-47ce-4b1c-b119-e0256e0ab97f" />
 
 1. Open the post as described in Task 3.
 2. Tap the comment input field at the bottom of the screen.
