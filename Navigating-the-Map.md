@@ -37,6 +37,7 @@ When the map opens:
 1. Tap the **Search places…** field at the top.
 2. Type a place name, business name, or address (for example, *Pizza*, *Starbucks*, *123 Main St*).
 3. Results appear ranked by proximity to your current location.
+
 When you select a result:
 * A marker is placed on that location on the map.
 * The map centers on that location.
@@ -54,6 +55,7 @@ To clear your search:
 
 1. Search for or tap a location on the map as described in Task 2.
 2. When the destination is selected, the map automatically requests a route from your current location.
+
 Once the route appears:
 * A blue line is drawn on the map from your location to your chosen destination.
 * The map adjusts to fit both the starting point and endpoint on screen.
@@ -68,6 +70,7 @@ Once the route appears:
 
 1. Tap the Clear Route button in the bottom-right corner of the screen.
 2. The route and destination marker will be removed.
+
 To return to your location:
 * Tap Recenter
 
