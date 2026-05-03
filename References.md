@@ -1,7 +1,7 @@
 # Smart City References
 
 ## Overview
-Author(s): Carlos Moll
+**Author(s)**: Carlos Moll
 
 This page lists all the references that were used in the development of the Smart City application. 
 
