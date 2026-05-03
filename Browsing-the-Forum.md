@@ -17,8 +17,17 @@ The Community Forum is a geo-tagged feed of posts created by nearby residents. E
 **Interface:** [Forum Feed](https://github.com/westonc25/smart-city-team-gold/wiki/Forum-Feed)
 
 1. From any authenticated screen, tap the **Forum** tab in the bottom navigation bar.
+
+<img width="655" height="237" alt="Image" src="https://github.com/user-attachments/assets/0e4c2c0e-cd70-45d3-a165-ee18920314c3" />
+
 2. The [Forum Feed](https://github.com/westonc25/smart-city-team-gold/wiki/Forum-Feed) loads, showing the **Community Forum** header, the post count, and a **+ Create Post** button.
+
+<img width="216" height="480" alt="Image" src="https://github.com/user-attachments/assets/039d9eb9-f739-4164-b684-1890a8ca7101" />
+
 3. While posts are loading, a loading state is shown. If no posts exist yet, an empty state reading **No posts yet** is displayed instead.
+
+<img width="216" height="480" alt="Image" src="https://github.com/user-attachments/assets/b887ba0a-021f-47d0-91e4-88e037ca3a98" />
+
 
 ---
 
@@ -27,13 +36,18 @@ The Community Forum is a geo-tagged feed of posts created by nearby residents. E
 **Interface:** [Forum Feed](https://github.com/westonc25/smart-city-team-gold/wiki/Forum-Feed) — post cards
 
 1. Scroll vertically through the feed to browse posts.
+
+<img width="216" height="480" alt="Image" src="https://github.com/user-attachments/assets/267aa8c1-dc82-4dbb-b590-8856d66652ef" />
+
 2. Each card shows:
     - A **category chip** (for example, *Safety*, *Events*, *Question*, *General*)
     - A **timestamp** (relative, such as *2h ago*)
     - A **title** and a short **preview** of the post body
     - The **author's display name**
     - The **comment count**
-3. Pull down on the feed to refresh and pull in any new posts from the backend.
+    - The **vote count**
+
+<img width="483" height="210" alt="Image" src="https://github.com/user-attachments/assets/e28e2800-51f0-4c64-b94d-42b3ecdb03e0" />
 
 ---
 
@@ -42,6 +56,9 @@ The Community Forum is a geo-tagged feed of posts created by nearby residents. E
 **Interface:** Post Detail screen (opened from the [Forum Feed](https://github.com/westonc25/smart-city-team-gold/wiki/Forum-Feed))
 
 1. In the feed, tap any post card.
+
+<img width="400" height="905" alt="Image" src="https://github.com/user-attachments/assets/74670e27-869d-4143-be2c-f38a28f43d95" />
+
 2. The post detail screen opens, showing:
     - The full post title and body
     - The author and timestamp
