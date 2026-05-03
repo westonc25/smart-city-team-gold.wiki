@@ -6,9 +6,7 @@
 The Map Screen is the main interactive view of the app, allowing users to see their location, search for places, and get directions. Users arrive here after logging in or by selecting the Map tab. 
 
 ## Annotated Screenshot
-<img width="831" height="941" alt="Screenshot 2026-05-02 205839" src="https://github.com/user-attachments/assets/b1847c5d-06f5-48c6-85a3-c764a43367f5" />
-
-<img width="667" height="932" alt="Screenshot 2026-05-02 220032" src="https://github.com/user-attachments/assets/9d69cb83-aff3-4b7b-a950-61aade1ce7f3" />
+<img width="831" height="1884" alt="Screenshot 2026-05-02 205839" src="https://github.com/user-attachments/assets/c2259009-990c-4080-956b-750daf6cc39b" />
 
 ## Layout Reference
 1. **Search Header**: Contains the Search Bar and Notification Bell at the top of the screen.
