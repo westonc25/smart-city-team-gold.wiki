@@ -1,6 +1,6 @@
 # Map Screen
 
-**Author(s):** Tony Cairuz, Úlfr
+**Author(s):** Tony Cairuz, Joshua Connelly
 
 ## Description
 The Map Screen is the main interactive view of the app, allowing users to see their location, search for places, and get directions. Users arrive here after logging in or by selecting the Map tab. 
